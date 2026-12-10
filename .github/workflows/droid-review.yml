@@ -12,8 +12,8 @@ concurrency:
 
 jobs:
   droid-review:
-    # Skip drafts and Dependabot, which Droid cannot review (bot actors are refused).
-    if: ${{ !github.event.pull_request.draft && github.event.pull_request.user.login != 'dependabot[bot]' && github.actor != 'dependabot[bot]' }}
+    # Skip drafts, fork PRs (no secrets / OIDC), and Dependabot, which Droid cannot review.
+    if: ${{ !github.event.pull_request.draft && !github.event.pull_request.head.repo.fork && github.event.pull_request.user.login != 'dependabot[bot]' && github.actor != 'dependabot[bot]' }}
     runs-on: ubuntu-latest
     permissions:
       contents: read
