@@ -18,11 +18,9 @@
   },
   "homepage": "https://github.com/trystant/covid-misinformation-bingo#readme",
   "devDependencies": {
-    "@babel/core": "^7.10.0",
-    "@babel/preset-env": "^7.10.0",
-    "babel-jest": "^26.0.1",
-    "jest": "^26.0.1",
-    "webpack": "^4.43.0",
-    "webpack-cli": "^3.3.11"
+    "@babel/core": "^7.29.17",
+    "@babel/preset-env": "^7.29.17",
+    "babel-jest": "^30.5.2",
+    "jest": "^30.5.2"
   }
 }
